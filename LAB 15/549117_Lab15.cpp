@@ -5,7 +5,7 @@
 // Registration number: 549117
 // Section:             BSDS 3A
 //
-// Compile: g++ -std=c++11 549117_Lab14.cpp -o lab15
+// Compile: g++ -std=c++11 549117_Lab15.cpp -o lab15
 // Run:     ./lab15        (no input needed, all tests are scripted)
 //
 // Acknowledgement: Claude (Anthropic's AI assistant) was used to write this
